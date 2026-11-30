@@ -14,13 +14,8 @@ simple strategy can lose to buy-and-hold, so backtests can mislead.
 1. pip install -r requirements.txt
 2. streamlit run dashboard.py
 
-
 ## What I learned
-I learned how to download stock data with Python, calculate moving
-averages, and build a dashboard with Streamlit. I also saw that a
-simple strategy can lose to buy-and-hold, so backtests can mislead.
-
-
+(write 2 or 3 lines in your own words here)
 
 ## Disclaimer
 Educational only. Past results do not predict future performance.
