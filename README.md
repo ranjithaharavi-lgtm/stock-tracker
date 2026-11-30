@@ -1,8 +1,8 @@
 # Stock Tracker Dashboard
 
-I learned how to download stock data with Python, calculate moving
-averages, and build a dashboard with Streamlit. I also saw that a
-simple strategy can lose to buy-and-hold, so backtests can mislead.
+A Python project that fetches NSE stock data, plots moving averages,
+and tests a moving-average crossover strategy against buy-and-hold.
+Built with Python, yfinance, pandas, matplotlib and Streamlit.
 
 ## Features
 - Latest, highest and lowest closing price
@@ -15,7 +15,9 @@ simple strategy can lose to buy-and-hold, so backtests can mislead.
 2. streamlit run dashboard.py
 
 ## What I learned
-(write 2 or 3 lines in your own words here)
+I learned how to download stock data with Python, calculate moving
+averages, and build a dashboard with Streamlit. I also saw that a
+simple strategy can lose to buy-and-hold, so backtests can mislead.
 
 ## Disclaimer
 Educational only. Past results do not predict future performance.
